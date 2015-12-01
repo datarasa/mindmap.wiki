@@ -1,1 +1,1 @@
-Welcome to the Mindmap wiki!
+Mindmap is used to build a mind map based to some content & users in system.
