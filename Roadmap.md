@@ -22,3 +22,49 @@
 </tr>
 </tbody>
 </table>
+
+**2. MS_DEC_END_2015 - FIRST VERSION INSTALL PROFILE**
+<table>
+  <tbody>
+    <tr>
+      <td>No.</td>
+      <td>Title </td>
+      <td>Status</td>
+    </tr>
+    <tr>
+      <td>2.1</td>
+      <td>User Management</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.2</td>
+      <td>General purpose Wiki</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>2.3</td>
+      <td>Follow stuff</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.4</td>
+      <td>Theme design &amp; Development</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.5</td>
+      <td>Comments Feature</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.6</td>
+      <td>Install profile (first version)</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.7</td>
+      <td>Testing &amp; Debugging</td>
+      <td>Pending</td>
+    </tr>
+  </tbody>
+</table>
