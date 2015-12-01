@@ -68,3 +68,29 @@
     </tr>
   </tbody>
 </table>
+
+**3. MS_JAN_END_2016 - MICRO SERVICES**
+<table>
+  <tbody>
+    <tr>
+      <td> No. </td>
+      <td> Title </td>
+      <td>Status</td>
+    </tr>
+    <tr>
+      <td>3.1</td>
+      <td>Theme design &amp; Development (continued)</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>3.2</td>
+      <td>Vert.x (Implementation)</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>3.3</td>
+      <td>Relationship Graph (continued)</td>
+      <td>Pending</td>
+    </tr>
+  </tbody>
+</table>
