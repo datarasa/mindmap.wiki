@@ -66,10 +66,15 @@
       <td>Testing &amp; Debugging</td>
       <td>Pending</td>
     </tr>
+    <tr>
+      <td>2.8</td>
+      <td>Mindgraph  (Implementation)</td>
+      <td>Pending</td>
+    </tr>
   </tbody>
 </table>
 
-**3. MS_JAN_END_2016 - MICRO SERVICES**
+**3. MS_JAN_END_2016**
 <table>
   <tbody>
     <tr>
