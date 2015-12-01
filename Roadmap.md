@@ -84,12 +84,7 @@
     </tr>
     <tr>
       <td>3.2</td>
-      <td>Vert.x (Implementation)</td>
-      <td>Pending</td>
-    </tr>
-    <tr>
-      <td>3.3</td>
-      <td>Relationship Graph (continued)</td>
+      <td>Mindgraph  (Implementation)</td>
       <td>Pending</td>
     </tr>
   </tbody>
