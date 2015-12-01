@@ -16,13 +16,8 @@
   <td>Done</td>
 </tr>
 <tr>
-  <td>1.3</td>
-  <td>Data Source Wiki</td>
-  <td>Pending</td>
-</tr>
-<tr>
   <td>1.4</td>
-  <td>Catalog Tagging</td>
+  <td>Tagging</td>
   <td>Pending</td>
 </tr>
 </tbody>
