@@ -18,7 +18,7 @@
 <tr>
   <td>1.3</td>
   <td>Tagging</td>
-  <td>Pending</td>
+  <td>Done</td>
 </tr>
 </tbody>
 </table>
@@ -54,7 +54,7 @@
     <tr>
       <td>2.5</td>
       <td>Comments Feature</td>
-      <td>Pending</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>2.6</td>
