@@ -34,7 +34,7 @@
     <tr>
       <td>2.1</td>
       <td>Color Palette</td>
-      <td>Pending</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>2.2</td>
