@@ -33,7 +33,7 @@
     </tr>
     <tr>
       <td>2.1</td>
-      <td>User Management</td>
+      <td>Color Palette</td>
       <td>Pending</td>
     </tr>
     <tr>
@@ -42,11 +42,15 @@
       <td>Done</td>
     </tr>
     <tr>
-      <td>2.5</td>
+      <td>2.3</td>
       <td>Comments Feature</td>
       <td>Done</td>
     </tr>
-
+    <tr>
+      <td>2.4</td>
+      <td>Add Custom Node</td>
+      <td>Done</td>
+    </tr>
   </tbody>
 </table>
 
