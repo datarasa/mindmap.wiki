@@ -42,35 +42,11 @@
       <td>Done</td>
     </tr>
     <tr>
-      <td>2.3</td>
-      <td>Follow stuff</td>
-      <td>Pending</td>
-    </tr>
-    <tr>
-      <td>2.4</td>
-      <td>Theme design &amp; Development</td>
-      <td>Pending</td>
-    </tr>
-    <tr>
       <td>2.5</td>
       <td>Comments Feature</td>
       <td>Done</td>
     </tr>
-    <tr>
-      <td>2.6</td>
-      <td>Install profile (first version)</td>
-      <td>Pending</td>
-    </tr>
-    <tr>
-      <td>2.7</td>
-      <td>Testing &amp; Debugging</td>
-      <td>Pending</td>
-    </tr>
-    <tr>
-      <td>2.8</td>
-      <td>Mindgraph  (Implementation)</td>
-      <td>Pending</td>
-    </tr>
+
   </tbody>
 </table>
 
@@ -89,6 +65,36 @@
     </tr>
     <tr>
       <td>3.2</td>
+      <td>Mindgraph  (Implementation)</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.1</td>
+      <td>User Management</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.3</td>
+      <td>Follow stuff</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.4</td>
+      <td>Theme design &amp; Development</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.6</td>
+      <td>Install profile (first version)</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.7</td>
+      <td>Testing &amp; Debugging</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>2.8</td>
       <td>Mindgraph  (Implementation)</td>
       <td>Pending</td>
     </tr>
