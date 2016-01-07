@@ -73,32 +73,32 @@
       <td>Pending</td>
     </tr>
     <tr>
-      <td>2.1</td>
+      <td>3.3</td>
       <td>User Management</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>2.3</td>
+      <td>3.4</td>
       <td>Follow stuff</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>2.4</td>
+      <td>3.5</td>
       <td>Theme design &amp; Development</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>2.6</td>
+      <td>3.6</td>
       <td>Install profile (first version)</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>2.7</td>
+      <td>3.7</td>
       <td>Testing &amp; Debugging</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>2.8</td>
+      <td>3.8</td>
       <td>Mindgraph  (Implementation)</td>
       <td>Pending</td>
     </tr>
